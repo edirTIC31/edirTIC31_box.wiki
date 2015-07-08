@@ -1,7 +1,7 @@
 # Portail documentaire sur l'utilisation du Git
 
 ### Généralités
-Le Git du projet [__edirTIC31_main_courante__](https://github.com/edirTIC31/edirTIC31_box) possède une structure pour le moment assez simple : 
+Le Git du projet [__edirTIC31_box__](https://github.com/edirTIC31/edirTIC31_box) possède une structure pour le moment assez simple : 
 - une seule branche, _master_ (ajout d'autres branches de développement prévu prochainement)
 - un sous-répertoire de travail ([**__pictures__**](https://github.com/edirTIC31/edirTIC31_box/tree/master/pictures))
 
